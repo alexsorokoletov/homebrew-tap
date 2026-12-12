@@ -1,5 +1,5 @@
 class Chonkmap < Formula
-  desc "Disk map for coding agents: the bytes that come back when a path is deleted (APFS)"
+  desc "Disk map for coding agents: bytes a delete really frees on APFS"
   homepage "https://github.com/alexsorokoletov/chonkmap"
   url "https://github.com/alexsorokoletov/chonkmap/releases/download/v0.2.0/chonkmap-v0.2.0-aarch64-apple-darwin.tar.gz"
   sha256 "9656f09dcc7111a4cf009468f8165e9a14dc17c4230471530607e54159be483e"
